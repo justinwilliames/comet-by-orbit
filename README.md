@@ -12,7 +12,7 @@
 
 **Comet is a macOS menu-bar dictation app.** Hold a shortcut, speak, and the cleaned text drops into the app you are already using. Or go fully hands-free: arm a wake word and dictate — then run commands by voice, including a set for driving Claude Code without touching the keyboard.
 
-> [get.yourorbit.team/comet](https://get.yourorbit.team/comet) · Download from the Orbit Downloads page
+> **Free and open source** under the MIT licence. Download the latest `.dmg` from [GitHub Releases](https://github.com/justinwilliames/comet-by-orbit/releases/latest), or build it from source.
 
 ## Star History
 
@@ -67,7 +67,7 @@ Comet is currently distributed unsigned (an Apple Developer ID is on the way). T
 
 ### 1. Download
 
-Grab the latest `.dmg` from [Releases](https://github.com/justinwilliames/comet-by-orbit/releases/latest) or from the [Orbit Downloads page](https://get.yourorbit.team/comet).
+Grab the latest `.dmg` from [GitHub Releases](https://github.com/justinwilliames/comet-by-orbit/releases/latest). Comet is free; there is no paid version.
 
 ### 2. Drag to Applications
 
@@ -197,7 +197,7 @@ Comet is an MIT-licensed fork of [Whispur](https://github.com/sophiie-ai/whispur
 **Brand & distribution**
 - Orbit identity (logo, indigo palette `#6366F1`, mic SF Symbol menu-bar icon).
 - Bundle identifier: `team.yourorbit.OrbitDictation` (Whispur is `ai.sophiie.whispur`); Application Support and Keychain service rescoped to match.
-- Distributed from `get.yourorbit.team/comet` and this repo's GitHub Releases. Currently ad-hoc signed (proper Developer ID signing pending).
+- Free and open source, distributed only through this repo's GitHub Releases. Currently ad-hoc signed (proper Developer ID signing pending).
 
 **Xcode project & internal symbols are Comet-named** — `Comet.xcodeproj`, target/module `Comet`, `CometApp`, `CometTests`. The bundle identifier stays `team.yourorbit.OrbitDictation` (frozen for install continuity), and behaviour-level files still track upstream. A `git merge upstream/main` may need manual resolution on the renamed app struct and module name.
 
