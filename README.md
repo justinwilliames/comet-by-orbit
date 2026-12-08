@@ -1,3 +1,5 @@
+> **Comet is now part of Orbit.** Its dictation, shortcuts and hands-free prompting live on as Orbit Dictation in the [Orbit app](https://github.com/justinwilliames/pulsar-by-orbit). Turn it on in Orbit under Settings, then Dictation. This repository is archived and no longer updated.
+
 <div align="center">
 
 <img src="assets/readme/comet-header.png" alt="Comet — hold, speak, it's already typed" width="640" />
